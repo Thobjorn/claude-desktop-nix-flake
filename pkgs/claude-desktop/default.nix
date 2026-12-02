@@ -107,7 +107,7 @@ let
     nspr
     nss
     pango
-    pipewire,
+    pipewire
     stdenv.cc.cc.lib
     systemd
     vulkan-loader
